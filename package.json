@@ -20,7 +20,7 @@
         "eslint-plugin-import": "^2.26.0",
         "eslint-plugin-vue": "^9.8.0",
         "lodash-es": "^4.17.21",
-        "postcss": "^8.4.20",
+        "postcss": "^8.5.23",
         "postcss-color-function": "^4.1.0",
         "resolve-url-loader": "^5.0.0",
         "rollup-plugin-analyzer": "^4.0.0",
